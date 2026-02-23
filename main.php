@@ -32,3 +32,4 @@ echo "\n";
 echo "$num1 == $num2 = ";
 var_export($num1 == $num2);
 echo "\n";
+echo "Este programa é do Ludson";
