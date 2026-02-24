@@ -1,5 +1,5 @@
 <?php
-echo "Calculadora com PHP";
+echo "Calculadora com PHP\n";
 $num1 = readline("Digite um número qualquer: ");
 $num2 = readline("Digite outro número qualquer: ");
 echo "Operadores Aritméticos";
@@ -32,4 +32,13 @@ echo "\n";
 echo "$num1 == $num2 = ";
 var_export($num1 == $num2);
 echo "\n";
-echo "Este programa é do Ludson";
+echo "Operadores Lógicos\n";
+echo "$num1 > $num2 e $num1 < $num2 = ";
+var_export($num1 > $num2 && $num1 < $num2);
+echo "\n";
+echo "$num1 > $num2 ou $num1 < $num2 = ";
+var_export($num1 > $num2 || $num1 < $num2);
+echo "\n";
+echo "$num1 > $num2 e não $num1 < $num2 = ";
+var_export($num1 > $num2 && !($num1 < $num2));
+echo "\n";
